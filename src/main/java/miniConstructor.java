@@ -16,8 +16,8 @@ public class miniConstructor{
             int finalAge = primerUser - userAge;
             System.out.print("наша программа говорит, вам еще жить и жить " + finalAge + " лет до 100");
         } else {
-            int mudrAge = userAge - primerUser;
-            System.out.print("ого, вы настоящий мудрец уже " + mudrAge + " лет");
+            int mudAge = userAge - primerUser;
+            System.out.print("ого, вы настоящий мудрец уже " + mudAge + " лет");
         }
     }
 }
