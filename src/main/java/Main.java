@@ -5,6 +5,6 @@ public class Main {
         Scanner myScanner = new Scanner(System.in);
         //FirstTask.start(myScanner);
         //SecondTask.start(myScanner);
-        ThridTask.start(myScanner);
+        ThirdTask.start(myScanner);
     }
 }

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ThridTask {
+public class ThirdTask {
 
     public static void start(Scanner myScanner) {
 
@@ -17,37 +17,16 @@ public class ThridTask {
         System.out.println("Введите второе целочисленное число: ");
         int secondNumber = myScanner.nextInt();
 
-            switch (numberOperation) {
-                case 1:
-                    System.out.print("Результат операции: " + (firstNumber + secondNumber));
-                    break;
-                case 2:
-                    System.out.print("Результат операции: " + (firstNumber - secondNumber));
-                    break;
-                case 3:
-                    System.out.print("Результат операции" + (firstNumber * secondNumber));
-                    break;
-            }
+        switch (numberOperation) {
+            case 1:
+                System.out.print("Результат операции: " + (firstNumber + secondNumber));
+                break;
+            case 2:
+                System.out.print("Результат операции: " + (firstNumber - secondNumber));
+                break;
+            case 3:
+                System.out.print("Результат операции" + (firstNumber * secondNumber));
+                break;
         }
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+}
